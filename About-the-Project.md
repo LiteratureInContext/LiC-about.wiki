@@ -1,6 +1,5 @@
-![Active_Users_2024](https://github.com/user-attachments/assets/6273ab73-fafa-4c5c-a5d5-47be76e9549c)
-![Countries_2024](https://github.com/user-attachments/assets/31a51619-8ec6-49a7-bd3b-406402f42ab8)
-
+![Active_Users_2024](https://github.com/user-attachments/assets/6273ab73-fafa-4c5c-a5d5-47be76e9549c#center)
+![Countries_2024](https://github.com/user-attachments/assets/31a51619-8ec6-49a7-bd3b-406402f42ab8#center)
 
 _Literature in Context_ is a "slow" digital humanities project and an open educational resource created in collaboration between students and faculty to provide a true, open replacement to print anthologies, on the one hand, and the wild west of Internet texts, on the other. Developed with the needs of teachers and students in mind, the project emphasizes quality born-digital classroom editions enhanced with searchability, citability, media-rich annotations and audiobooks, facsimile page images, linked data and data visualizations, social annotation through a native Hypothesis layer, and custom coursepack creation. Teachers can create customized mini-anthologies with any content in the collection, whether in whole or in excerpted form.
 
